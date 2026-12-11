@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Chess Master 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="top">
+  <div id="clk"><span id="tb">Black 10:00</span><span id="tw">White 10:00</span></div>
+  <div id="st">White to move</div>
+</div>
+<div id="bar">
+  <button id="bUndo">Undo</button>
+  <button id="bCam">Reset view</button>
+  <button id="bMenu">Menu</button>
+</div>
+<div id="menu" class="hid">
+  <div class="card">
+    <h2>Chess Master</h2>
+    <label>Mode <select id="mode"><option value="cpu">Player vs Computer</option><option value="pvp">Local 2 players</option></select></label>
+    <label>Level <select id="lvl"><option value="1">Easy</option><option value="2" selected>Medium</option><option value="3">Hard</option></select></label>
+    <label>Timer <select id="tm"><option value="600">10 min</option><option value="300">5 min</option><option value="180">3 min</option><option value="0">Off</option></select></label>
+    <label>Sound <button id="bSnd">On</button></label>
+    <label>Volume <input id="vol" type="range" min="0" max="1" step="0.05" value="0.6"></label>
+    <div id="hist"></div>
+    <button id="bGo">Resume</button>
+    <button id="bNew">Start new game</button>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
